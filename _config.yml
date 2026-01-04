@@ -1,0 +1,10 @@
+title: "Emin Söylemez"
+description: "Research | Publications | Projects"
+theme: minima
+
+# Menü
+header_pages:
+  - research.md
+  - publications.md
+  - projects.md
+  - cv.md
