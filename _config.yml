@@ -1,0 +1,12 @@
+title: "Emin Söylemez"
+description: "Research | Publications | Projects"
+url: "https://EminSoylemez.github.io"
+
+theme: minima
+
+header_pages:
+  - about.md
+  - research.md
+  - projects.md
+  - publications.md
+  - cv.md
