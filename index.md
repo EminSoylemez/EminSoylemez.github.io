@@ -1,7 +1,10 @@
 ---
-layout: home
+layout: about
 title: Home
+permalink: /
+subtitle: Undergraduate Researcher | Photonics | Nanophotonics
 ---
+
 
 Welcome to my personal website! I'm **Emin Söylemez**. I'm an undergraduate researcher in the Smart Nanophotonics Research Group at Abdullah Gül University, Turkiye.
 
