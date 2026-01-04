@@ -7,7 +7,8 @@ nav_order: 2
 ---
 
 
-{% include figure.liquid path="assets/img/about-1.jpg" class="img-fluid rounded" zoomable=true caption="Detail from a classical painting" %}
+<img src="/assets/img/about-1.jpg" alt="About image 1" style="max-width: 100%; height: auto; border-radius: 12px;">
+
 
 
 > “Sometimes it is the simplest curiosity - like asking why something glows, bends, or vanishes - that leads you to discover the world differently.”
@@ -18,7 +19,7 @@ Eventually, I discovered my passion: photonics, a field that beautifully merges 
 
 My research is currently dedicated to the development of silver nanowire-based transparent conductive films and finding new ways of improving their conductivity, transparency, and lifespan to be applied in upcoming optoelectronic devices. Whether it is optimizing a dip-coating process or building an optical communication system, each project takes me one step further towards achieving substantial technological advancement.
 
-{% include figure.liquid path="assets/img/about-2.jpg" class="img-fluid rounded" zoomable=true %}
+<img src="/assets/img/about-2.jpg" alt="About image 1" style="max-width: 100%; height: auto; border-radius: 12px;">
 
 Beyond the laboratory, I am attracted to more subdued universes - universes fashioned through words, music, and immortal brushstrokes. Literature has shown me the elegance of ordinary strife, and classical music conveys truths that words cannot. Centuries-old paintings remind me of our common quest for meaning, balance, and clarity amidst life's ambiguity.
 
@@ -26,4 +27,4 @@ It is maybe through stories and art that I have come to learn my most important 
 
 Thank you for getting this far. I welcome you to find out more about my projects or contact me for discussion, collaboration, or just to share a moment of curiosity.
 
-{% include figure.liquid path="assets/img/about-3.jpg" class="img-fluid rounded" zoomable=true %}
+<img src="/assets/img/about-3.jpg" alt="About image 1" style="max-width: 100%; height: auto; border-radius: 12px;">
