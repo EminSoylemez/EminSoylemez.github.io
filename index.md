@@ -2,7 +2,8 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Undergraduate Researcher | Photonics | Nanophotonics
+nav: true
+nav_order: 1
 ---
 
 
