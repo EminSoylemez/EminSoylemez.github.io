@@ -13,6 +13,6 @@ These electrodes are being fabricated through silver nanowire networks, or simpl
 
 Transparent conductive electrodes are integral parts of modern optoelectronics and are being applied widely in a number of applications from solar cells and touchscreens to LEDs and flexible displays. Although ITO is being used widely, it is brittle, costly, and not ideal for flexible applications due to scarce resources of indium and aggressive processing conditions. Therefore, it is necessary to create alternatives like AgNWs for future flexible electronics.
 
-![Microscope Images of AgNWs on Substrate](/assets/img/agnw-microscope.jpg)
+{% include figure.html path="assets/img/agnw-microscope.png" class="img-fluid rounded" zoomable=true %}
 
 My present work involves the fabrication and optimization of AgNW-based transparent conductive films through Layer-by-Layer (LbL) electrostatic self-assembly techniques. Through sequential deposition of charged polymers such as poly(diallyldimethylammonium chloride) (PDDA) and poly(sodium 4-styrene sulfonate) (PSS), we create stable and uniform charged surfaces that significantly improve AgNW adhesion, reduce junction resistance, and enhance overall conductivity and mechanical stability.
