@@ -4,4 +4,4 @@ title: CV
 permalink: /cv/
 ---
 
-CV’yi buraya yazabiliriz ya da PDF ekleyip linkleriz.
+📄 **CV (PDF)**: [Download / View](/assets/cv.pdf)
